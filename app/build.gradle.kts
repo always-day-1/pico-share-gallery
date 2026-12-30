@@ -111,7 +111,6 @@ android {
 
     lint {
         abortOnError = true
-        checkReleaseBuilds = false
         warningsAsErrors = false
         disable.addAll(
             listOf(
