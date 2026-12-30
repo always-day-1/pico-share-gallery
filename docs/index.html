@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>空间相册+ (Spatial Gallery+) — PICO OS 6</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", Arial, sans-serif;
+      background: radial-gradient(circle at top left, #152b30 0%, #0e1620 55%);
+      color: #eef6f8;
+      padding: 24px;
+    }
+    .card {
+      max-width: 640px;
+      background: #141f2d;
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 22px;
+      padding: 36px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+    }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    p { color: #b7ccd8; line-height: 1.7; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    a.primary { background: #34d399; color: #082019; }
+    a.ghost { border: 1px solid rgba(52, 211, 153, 0.4); color: #9ef5d8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>空间相册+（Spatial Gallery+）</h1>
+    <p>专为 PICO OS 6 打造的深烟熏云晶空间相册与跨端快享工具：支持 3D 空间媒体管理、独立 3 键冬瓜悬浮胶囊、系统截屏自动收录与本地局域网快传。</p>
+    <div class="links">
+      <a class="btn primary" href="./privacy.html">查看隐私政策 / Privacy Policy</a>
+      <a class="btn ghost" href="https://github.com/wjykyhhh/pico-share-gallery">GitHub 仓库</a>
+    </div>
+  </div>
+</body>
+</html>

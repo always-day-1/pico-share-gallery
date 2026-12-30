@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+*.jks
+*.keystore
+.DS_Store
+captures/
+*.log
+__pycache__/
+*.pyc
+.vibelab/
